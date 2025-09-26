@@ -1,0 +1,70 @@
+{
+  "Season": [
+    "Autumn",
+    "Spring",
+    "Summer",
+    "Winter"
+  ],
+  "SubCategory": [
+    "Bib-Shorts",
+    "Bike Racks",
+    "Bike Stands",
+    "Bottles and Cages",
+    "Bottom Brackets",
+    "Brakes",
+    "Caps",
+    "Chains",
+    "Cleaners",
+    "Cranksets",
+    "Derailleurs",
+    "Fenders",
+    "Forks",
+    "Gloves",
+    "Handlebars",
+    "Headsets",
+    "Helmets",
+    "Hydration Packs",
+    "Jerseys",
+    "Locks",
+    "Mountain Bikes",
+    "Mountain Frames",
+    "Pedals",
+    "Pumps",
+    "Road Bikes",
+    "Road Frames",
+    "Saddles",
+    "Shorts",
+    "Socks",
+    "Tights",
+    "Tires and Tubes",
+    "Touring Bikes",
+    "Touring Frames",
+    "Vests",
+    "Wheels"
+  ],
+  "Müşteri_Segmenti": [
+    "Ekonomik",
+    "Lüks",
+    "Orta Seviye",
+    "Premium"
+  ],
+  "Color": [
+    "Black",
+    "Blue",
+    "Multi",
+    "Red",
+    "Renksiz Ürün",
+    "Silver",
+    "Silver/Black",
+    "White",
+    "Yellow"
+  ],
+  "Country_Region": [
+    "Australia",
+    "Canada",
+    "France",
+    "Germany",
+    "United Kingdom",
+    "United States"
+  ]
+}
